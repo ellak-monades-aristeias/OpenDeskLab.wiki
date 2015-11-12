@@ -35,3 +35,17 @@ As far as the cost is concerned, OpenDeskLab can be configured in various ways, 
 The most expensive parts of OpenDeskLab are the electrical and and pneumatic parts of the `Cable Routing <https://opendesklab.readthedocs.org/en/latest/include/parts/cable_routing.html#bill-of-materials>`_ module, which starts at 78 euros and can go up to 131 euros. The `Worktop <https://opendesklab.readthedocs.org/en/latest/include/parts/worktop.html#bill-of-materials>`_ on the other hand costs from 33 euros to about 56 euros each (considering different sizes).
 
 The aforementioned costs are calculated considering producing a large quantity of desks, in order to minimize the wasted raw material (Melamine sheet, Worktop sheet, Box of screws etc). In other cases, the cost may vary significantly.
+
+Open Data
+---------
+
+The project is licensed under the `CC-BY-SA 4.0`_ license, and all the deliverables of this project are deliberately shared using open standards. The CAD files have been released publicly in GrabCAD_, an online CAD collaboration tool. Through GrabCAD, anyone can download the files in neutral formats (STEP_, IGES_, STL_) even if it is uploaded in a proprietary format. The files have been originally uploaded in SolidWorks_ 2016 format.
+
+The parts are also shared in fully dimensioned A3 PDF files for complete openness.
+
+.. _CC-BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+.. _STEP: https://en.wikipedia.org/wiki/ISO_10303-21
+.. _IGES: https://en.wikipedia.org/wiki/IGES
+.. _STL: https://en.wikipedia.org/wiki/STL_(file_format)
+.. _GrabCAD: https://grabcad.com/library/opendesklab-2
+.. _SolidWorks: http://www.solidworks.com/
