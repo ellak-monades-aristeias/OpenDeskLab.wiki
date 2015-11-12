@@ -1,0 +1,37 @@
+=======================================
+Welcome to OpenDeskLab's documentation!
+=======================================
+
+OpenDeskLab continuous documentation can be found in `Read the Docs <https://opendesklab.readthedocs.org>`_
+
+Description
+-----------
+
+OpenDeskLab aims at creating an open design for laboratory desks that is
+
+- Modular structure
+- Reconfigurable dimensions
+- Safe
+- Easy to build
+- Low cost
+- Highly functional
+
+The material used for the structure of is mostly melamine boards, that can be precut by any CNC supplier to the given dimensions. The assembly of an OpenDeskLab is designed so as to require only the basic of the tools, such as a Pozidriv screwdriver. The desk itself can be configured in many different ways, and the materials as well as the aesthetics can be customized according to the owners taste.
+
+All the materials chosen for the OpenDeskLab (and their respective sockets) are dimensioned according to the International standards and can be sourced online or in many local stores. The desk can be assembled easily, following the instructive videos provided for each component. Various components are provided, although anyone can design his own component to pair with the already developed ones.
+
+OpenDeskLab can be built in three, four and five module variants. The builder may choose the modules that will form his desk according to his needs, and the modular design will accommodate every customization (with some minor limitations) possible. 
+
+Applications
+------------
+
+The main audience that OpenDeskLab targets are high school laboratories and home/diy/hackerspace/fablab places. Due to its' modular nature, OpenDeskLab can be used in a variety of applications, including (but not limited to) electrical, chemical and general use workbenches. It can provide electrical as well as gas connections, water supply and drain and of course ventilation. A hazardous materials storage is also provided that is the only fully self-contained module that can provide a safe storage for chemicals and flammables.  
+
+Costs
+-----
+
+As far as the cost is concerned, OpenDeskLab can be configured in various ways, altering the cost significantly. The most expensive module is by far the `Hazardous Materials Cabinet <https://opendesklab.readthedocs.org/en/latest/include/parts/hazardous_materials_cabinet.html#bill-of-materials>`_, costing about 226 euros. On the other hand, the `Drawer Cabinet <https://opendesklab.readthedocs.org/en/a/include/parts/drawer_cabinet.html#bill-of-materials>`_ costs only 56 euros, the `Double Cabinet <https://opendesklab.readthedocs.org/en/latest/include/parts/double_cabinet.html#bill-of-materials>`_ costs 57 euros and the `Single Cabinet <https://opendesklab.readthedocs.org/en/latest/include/parts/single_cabinet.html#bill-of-materials>`_ costs only 40 euros. The additional modules that are necessary cost considerably less, for example the `Short Desk Back <https://opendesklab.readthedocs.org/en/latest/include/parts/desk_back.html#id3>`_ starts at about 39 euros and can go up to 82 euros for the tall version, or the `Side Panels <https://opendesklab.readthedocs.org/en/latest/include/parts/desk_side.html#id3>`_ cost 22 or 33 euros both, for the short or tall versions respectively. 
+
+The most expensive parts of OpenDeskLab are the electrical and and pneumatic parts of the `Cable Routing <https://opendesklab.readthedocs.org/en/latest/include/parts/cable_routing.html#bill-of-materials>`_ module, which starts at 78 euros and can go up to 131 euros. The `Worktop <https://opendesklab.readthedocs.org/en/latest/include/parts/worktop.html#bill-of-materials>`_ on the other hand costs from 33 euros to about 56 euros each (considering different sizes).
+
+The aforementioned costs are calculated considering producing a large quantity of desks, in order to minimize the wasted raw material (Melamine sheet, Worktop sheet, Box of screws etc). In other cases, the cost may vary significantly.
